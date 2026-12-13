@@ -68,7 +68,7 @@
   - session-manager
   - session-store
   - sessions
-  updated_at: '2026-10-20T16:39:46Z'
+  updated_at: '2026-12-12T19:14:29Z'
   url: https://github.com/vividvilla/simplesessions
 - category: libs
   description: An extremely tiny utility for unmarshalling and scanning querystrings
@@ -98,7 +98,7 @@
   language: Go
   license: MIT License
   name: calert
-  stars: 213
+  stars: 214
   topics:
   - alerting
   - alertmanager
@@ -144,7 +144,7 @@
   license: GNU Affero General Public License v3.0
   logo: listmonk.svg
   name: listmonk
-  stars: 24585
+  stars: 24682
   topics:
   - campaign
   - campaign-management
@@ -184,7 +184,7 @@
   language: Go
   license: MIT License
   name: koanf
-  stars: 4256
+  stars: 4258
   topics:
   - config
   - config-loader
@@ -199,7 +199,7 @@
   - toml
   - viper
   - yaml
-  updated_at: '2026-11-19T16:02:38Z'
+  updated_at: '2026-12-12T23:03:06Z'
   url: https://github.com/knadh/koanf
 - category: utils
   description: Simple command-line utility to convert CSV, TSV and Excel files into
@@ -208,7 +208,7 @@
   language: Go
   license: MIT License
   name: csvtotable
-  stars: 1190
+  stars: 1192
   topics:
   - cli
   - data-visualization
@@ -293,7 +293,7 @@
   language: Go
   license: MIT License
   name: otpgateway
-  stars: 559
+  stars: 560
   topics:
   - email-verification
   - mobile-number-verification
@@ -355,7 +355,7 @@
   license: MIT License
   logo: dungbeetle.svg
   name: dungbeetle
-  stars: 1294
+  stars: 1295
   topics:
   - broker-backend
   - database
@@ -377,7 +377,7 @@
   language: Go
   license: Other
   name: simples3
-  stars: 216
+  stars: 217
   topics:
   - aws
   - aws-s3
@@ -510,7 +510,7 @@
   language: Python
   license: MIT License
   name: optionchainstream
-  stars: 163
+  stars: 164
   topics:
   - implied-volatility
   - option-chain-stream
@@ -755,7 +755,7 @@
   - html
   - html-to-flutter
   - tagflow
-  updated_at: '2026-11-12T09:01:15Z'
+  updated_at: '2026-12-12T12:11:07Z'
   url: https://github.com/devaryakjha/tagflow
 - category: libs
   description: Duckdb extension to calculate fnv hash, fnv partition bucket for a
@@ -788,7 +788,7 @@
   license: GNU Affero General Public License v3.0
   logo: libredesk.svg
   name: libredesk
-  stars: 3265
+  stars: 3822
   topics:
   - ai-agent
   - chat-widget
@@ -808,7 +808,7 @@
   - ticketing-system
   - vue
   - zendesk
-  updated_at: '2026-12-03T12:35:12Z'
+  updated_at: '2026-12-13T09:02:21Z'
   url: https://github.com/abhinavxd/libredesk
 - category: apps
   description: 'Self-hosted log analytics for ClickHouse, VictoriaLogs and Grafana
@@ -830,7 +830,7 @@
   - opentelemetry
   - self-hosted
   - victorialogs
-  updated_at: '2026-12-05T10:29:10Z'
+  updated_at: '2026-12-11T12:16:34Z'
   url: https://github.com/mr-karan/logchef
 - category: apps
   description: An open source self-service workflow execution platform
@@ -839,7 +839,7 @@
   license: Apache License 2.0
   logo: flowctl.svg
   name: flowctl
-  stars: 354
+  stars: 356
   topics:
   - automation
   - devops
@@ -850,14 +850,14 @@
   - self-service
   - workflow
   - workflow-automation
-  updated_at: '2026-11-14T03:10:05Z'
+  updated_at: '2026-12-11T05:50:47Z'
   url: https://github.com/cvhariharan/flowctl
 - category: services
   description: Terraform Provider for Warpgate
   github_uri: warp-tech/terraform-provider-warpgate
   language: Go
   name: terraform-provider-warpgate
-  stars: 37
+  stars: 38
   topics: []
   updated_at: '2026-11-30T21:00:17Z'
   url: https://github.com/warp-tech/terraform-provider-warpgate
@@ -881,7 +881,7 @@
   license: GNU Affero General Public License v3.0
   logo: hedwig.svg
   name: hedwig
-  stars: 78
+  stars: 79
   topics:
   - mail-server
   - rust
@@ -911,9 +911,9 @@
   license: GNU Affero General Public License v3.0
   logo: blobasaur.svg
   name: blobasaur
-  stars: 517
+  stars: 525
   topics: []
-  updated_at: '2026-12-02T17:15:39Z'
+  updated_at: '2026-12-12T12:11:37Z'
   url: https://github.com/iamd3vil/blobasaur
 - category: apps
   description: Whatomate is an open-source WhatsApp integration
@@ -922,7 +922,7 @@
   license: GNU Affero General Public License v3.0
   logo: whatomate.svg
   name: whatomate
-  stars: 1797
+  stars: 1804
   topics:
   - whatsapp
   - whatsapp-api
@@ -932,5 +932,5 @@
   - whatsapp-chat
   - whatsapp-voice-call
   - whatsapp-voip
-  updated_at: '2026-12-04T09:39:54Z'
+  updated_at: '2026-12-11T10:55:16Z'
   url: https://github.com/shridarpatil/whatomate
